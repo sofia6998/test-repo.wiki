@@ -12,5 +12,3 @@ DEV:
 
 ![dev](https://sofia.model2.ellie.ai/embed/model/69a3a87e-9c44-4790-9b68-13470eeb2e7e/preview.svg)
 
-PEN:
-![dev](https://sofia.pen.ellie.ai/embed/model/6c7885cf-23a5-4321-a89b-aaebcabd48a2/preview.svg)
